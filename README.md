@@ -236,3 +236,7 @@ cd agentic-continuous-delivery
 npm install
 npx acd-kit --help
 ```
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 timothywisdom.
